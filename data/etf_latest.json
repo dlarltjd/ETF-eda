@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16 09:39:18",
+  "collected_at": "2026-12-16 19:38:35",
   "result": {
     "etfItemList": [
       {
@@ -8322,10 +8322,10 @@
         "itemcode": "0191M0",
         "etfTabCode": 6,
         "itemname": "마이티 5월만기자동연장특수채(AAA)액티브",
-        "nowVal": 101675,
-        "risefall": "3",
-        "changeVal": 0,
-        "changeRate": 0.0,
+        "nowVal": 101700,
+        "risefall": "2",
+        "changeVal": 25,
+        "changeRate": 0.02,
         "nav": 101714.0,
         "threeMonthEarnRate": 0.868,
         "quant": 0,
