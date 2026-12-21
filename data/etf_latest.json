@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21 10:49:04",
+  "collected_at": "2026-12-21 19:58:06",
   "result": {
     "etfItemList": [
       {
@@ -6236,10 +6236,10 @@
         "itemcode": "0191W0",
         "etfTabCode": 6,
         "itemname": "HANARO 중기종합채권(A-이상)액티브",
-        "nowVal": 101205,
-        "risefall": "3",
-        "changeVal": 0,
-        "changeRate": 0.0,
+        "nowVal": 101275,
+        "risefall": "2",
+        "changeVal": 70,
+        "changeRate": 0.07,
         "nav": 101291.0,
         "threeMonthEarnRate": 1.7662,
         "quant": 0,
